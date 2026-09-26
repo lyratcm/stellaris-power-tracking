@@ -85,13 +85,13 @@ delta_to_omni = {
                 multiplier = spt_upkeep
             }
             upkeep = {
-                trigger = { owner = { is_catalytic_empire = yes country_uses_bio_ships = no } has_situation_flag = true_alloys has_global_flag = spt_ahead_upkeep }
+                trigger = { owner = { is_catalytic_empire = yes country_uses_bio_ships = yess } has_situation_flag = true_alloys has_global_flag = spt_ahead_upkeep }
                 food = @[ spt_ahead_upkeep * 2.25]
                 food = @[ spt_ahead_upkeep * 5.25 ]
                 multiplier = spt_upkeep
             }
             upkeep = {
-                trigger = { owner = { is_catalytic_empire = yes country_uses_bio_ships = yes } has_situation_flag = true_alloys has_global_flag = spt_ahead_upkeep }
+                trigger = { owner = { is_catalytic_empire = yes country_uses_bio_ships = no } has_situation_flag = true_alloys has_global_flag = spt_ahead_upkeep }
                 minerals = @[ spt_ahead_upkeep * 1.5 ]
                 food = @[ spt_ahead_upkeep * 2.25 ]
                 multiplier = spt_upkeep
