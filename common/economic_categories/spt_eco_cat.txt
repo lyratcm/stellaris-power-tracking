@@ -1,3 +1,19 @@
 spt_top_upkeep = {
 
 }
+
+spt_top_upkeep_research = {
+
+}
+
+spt_top_upkeep_unity = {
+
+}
+
+spt_top_upkeep_alloys = {
+
+}
+
+spt_top_upkeep_pops = {
+
+}
