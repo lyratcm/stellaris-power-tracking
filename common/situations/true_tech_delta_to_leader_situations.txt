@@ -25,51 +25,51 @@ delta_to_omni = {
             # spt_ahead_upkeep is 25
             ######################################### true pops ###################################################################
             upkeep = {
-                trigger = { owner = { country_uses_food = yes is_lithoid = no is_infernal_empire = no } has_situation_flag = true_pops has_global_flag = spt_ahead_upkeep }
+                trigger = { owner = { country_uses_food = yes is_lithoid = no is_infernal_empire = no not = { has_modifier = country_defaulted } } has_situation_flag = true_pops has_global_flag = spt_ahead_upkeep }
                 food = @[ spt_ahead_upkeep * 9 ]
                 multiplier = spt_upkeep
             }
             upkeep = {
-                trigger = { owner = { is_lithoid = yes country_uses_food = yes is_infernal_empire = no } has_situation_flag = true_pops has_global_flag = spt_ahead_upkeep }
+                trigger = { owner = { is_lithoid = yes country_uses_food = yes is_infernal_empire = no not = { has_modifier = country_defaulted } } has_situation_flag = true_pops has_global_flag = spt_ahead_upkeep }
                 minerals = @[ spt_ahead_upkeep * 9 ]
                 multiplier = spt_upkeep
             }
             upkeep = {
-                trigger = { owner = { country_uses_food = no is_infernal_empire = no } has_situation_flag = true_pops has_global_flag = spt_ahead_upkeep }
+                trigger = { owner = { country_uses_food = no is_infernal_empire = no not = { has_modifier = country_defaulted } } has_situation_flag = true_pops has_global_flag = spt_ahead_upkeep  }
                 energy = @[ spt_ahead_upkeep * 9 ]
                 multiplier = spt_upkeep
             }
             upkeep = {
-                trigger = { owner = { is_infernal_empire = yes } has_situation_flag = true_pops has_global_flag = spt_ahead_upkeep }
+                trigger = { owner = { is_infernal_empire = yes not = { has_modifier = country_defaulted } } has_situation_flag = true_pops has_global_flag = spt_ahead_upkeep }
                 energy = @[ spt_ahead_upkeep * 9 * 0.125 ]
                 multiplier = spt_upkeep
             }
             ######################################### true unity ###################################################################
             upkeep = {
-                trigger = { owner = { country_uses_consumer_goods = yes is_hive_empire = no } has_situation_flag = true_tradition has_global_flag = spt_ahead_upkeep }
+                trigger = { owner = { country_uses_consumer_goods = yes is_hive_empire = no not = { has_modifier = country_defaulted } } has_situation_flag = true_tradition has_global_flag = spt_ahead_upkeep }
                 consumer_goods = @[ spt_ahead_upkeep * 1 ]
                 multiplier = spt_upkeep
             }
             upkeep = {
-                trigger = { owner = { is_hive_empire = yes is_lithoid = no } has_situation_flag = true_tradition has_global_flag = spt_ahead_upkeep }
+                trigger = { owner = { is_hive_empire = yes is_lithoid = no not = { has_modifier = country_defaulted } } has_situation_flag = true_tradition has_global_flag = spt_ahead_upkeep }
                 food = @[ spt_ahead_upkeep * 1.5 ]
                 energy = @[ spt_ahead_upkeep * 1.5 ]
                 multiplier = spt_upkeep
             }
             upkeep = {
-                trigger = { owner = { is_hive_empire = yes is_lithoid = yes} has_situation_flag = true_tradition has_global_flag = spt_ahead_upkeep }
+                trigger = { owner = { is_hive_empire = yes is_lithoid = yes not = { has_modifier = country_defaulted } } has_situation_flag = true_tradition has_global_flag = spt_ahead_upkeep }
                 minerals = @[ spt_ahead_upkeep * 1.5 ]
                 energy = @[ spt_ahead_upkeep * 1.5 ]
                 multiplier = spt_upkeep
             }
             upkeep = {
-                trigger = { owner = { is_hive_empire = no country_uses_consumer_goods = no } has_situation_flag = true_tradition has_global_flag = spt_ahead_upkeep }
+                trigger = { owner = { is_hive_empire = no country_uses_consumer_goods = no not = { has_modifier = country_defaulted } } has_situation_flag = true_tradition has_global_flag = spt_ahead_upkeep }
                 energy = @[ spt_ahead_upkeep * 3 ]
                 multiplier = spt_upkeep
             }
             ######################################### true alloys ###################################################################
             upkeep = {
-                trigger = { owner = { is_catalytic_empire = no country_uses_bio_ships = no } has_situation_flag = true_alloys has_global_flag = spt_ahead_upkeep }
+                trigger = { owner = { is_catalytic_empire = no country_uses_bio_ships = no not = { has_modifier = country_defaulted } } has_situation_flag = true_alloys has_global_flag = spt_ahead_upkeep }
                 minerals = @[ spt_ahead_upkeep * 3 ]
                 multiplier = spt_upkeep
             }
@@ -79,36 +79,36 @@ delta_to_omni = {
             #     multiplier = spt_upkeep
             # }
             upkeep = {
-                trigger = { owner = { is_catalytic_empire = no country_uses_bio_ships = yes } has_situation_flag = true_alloys has_global_flag = spt_ahead_upkeep }
+                trigger = { owner = { is_catalytic_empire = no country_uses_bio_ships = yes not = { has_modifier = country_defaulted } } has_situation_flag = true_alloys has_global_flag = spt_ahead_upkeep }
                 minerals = @[ spt_ahead_upkeep * 1.5 ]
                 food = @[ spt_ahead_upkeep * 5.25 ]
                 multiplier = spt_upkeep
             }
             upkeep = {
-                trigger = { owner = { is_catalytic_empire = yes country_uses_bio_ships = yess } has_situation_flag = true_alloys has_global_flag = spt_ahead_upkeep }
+                trigger = { owner = { is_catalytic_empire = yes country_uses_bio_ships = yes not = { has_modifier = country_defaulted } } has_situation_flag = true_alloys has_global_flag = spt_ahead_upkeep }
                 food = @[ spt_ahead_upkeep * 2.25]
                 food = @[ spt_ahead_upkeep * 5.25 ]
                 multiplier = spt_upkeep
             }
             upkeep = {
-                trigger = { owner = { is_catalytic_empire = yes country_uses_bio_ships = no } has_situation_flag = true_alloys has_global_flag = spt_ahead_upkeep }
+                trigger = { owner = { is_catalytic_empire = yes country_uses_bio_ships = no not = { has_modifier = country_defaulted } } has_situation_flag = true_alloys has_global_flag = spt_ahead_upkeep }
                 minerals = @[ spt_ahead_upkeep * 1.5 ]
                 food = @[ spt_ahead_upkeep * 2.25 ]
                 multiplier = spt_upkeep
             }
             ######################################### true research ###################################################################
             upkeep = {
-                trigger = { owner = { is_gestalt = no is_individual_machine = no is_hive_empire = no } has_situation_flag = true_tech has_global_flag = spt_ahead_upkeep }
+                trigger = { owner = { is_gestalt = no is_individual_machine = no is_hive_empire = no not = { has_modifier = country_defaulted } } has_situation_flag = true_tech has_global_flag = spt_ahead_upkeep }
                 consumer_goods = @[ spt_ahead_upkeep * 1.5 ]
                 multiplier = spt_upkeep
             }
             upkeep = {
-                trigger = { owner = { is_hive_empire = yes } has_situation_flag = true_tech has_global_flag = spt_ahead_upkeep }
+                trigger = { owner = { is_hive_empire = yes not = { has_modifier = country_defaulted } } has_situation_flag = true_tech has_global_flag = spt_ahead_upkeep }
                 minerals = @[ spt_ahead_upkeep * 3 ]
                 multiplier = spt_upkeep
             }
             upkeep = {
-                trigger = { owner = { or = { is_individual_machine = yes is_gestalt = yes } is_hive_empire = no } has_situation_flag = true_tech has_global_flag = spt_ahead_upkeep }
+                trigger = { owner = { or = { is_individual_machine = yes is_gestalt = yes not = { has_modifier = country_defaulted } } is_hive_empire = no } has_situation_flag = true_tech has_global_flag = spt_ahead_upkeep }
                 energy = @[ spt_ahead_upkeep * 3 ]
                 multiplier = spt_upkeep
             }

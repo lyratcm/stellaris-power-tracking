@@ -134,6 +134,8 @@ true_research_type = { #
 	}
 	divide = value:true_empire_sprawl|SPRAWL_VALUE|0.001|
 	mult = value:true_modifier_speed|MODIFIER|$RESEARCH_SPEED$|
+	# don't account for ai catch up as we don't care, mod is meant for player dick measuring
+	subtract = modifier:ai_tech_catchup_bonus
 }
 
 true_research_produced = {
